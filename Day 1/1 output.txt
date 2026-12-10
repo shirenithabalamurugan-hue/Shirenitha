@@ -1,0 +1,9 @@
+### What AI **can’t** do (yet)
+
+- Feel emotions, have true understanding, or possess consciousness.  
+- Always know the “right” answer—its guesses are only as good as the data it learned from.  
+- Replace human creativity or judgment in many complex situations (e.g., moral decisions, deep artistic expression).
+
+### Bottom Line
+
+Artificial Intelligence is simply **computers learning from data to do tasks that normally need human smarts**—recognizing speech, spotting objects, recommending movies, and more. It’s not magic; it’s math, data, and clever programming working together to make machines a little smarter every day.
